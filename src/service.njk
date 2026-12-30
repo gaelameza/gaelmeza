@@ -1,0 +1,20 @@
+---
+layout: base.njk
+pagination:
+  data: services
+  size: 1
+  alias: s
+permalink: "/{{ s.slug }}/"
+eleventyComputed:
+  title: "{{ s.name }}"
+---
+<section class="stub">
+  <div class="wrap">
+    <span class="label">Service · {{ site.area }}</span>
+    <h1 class="display" style="margin-top:14px">{{ s.name }}<span class="red">.</span></h1>
+    <p style="font-size:20px">{{ s.short }}</p>
+    <p><strong>{{ s.rate }}</strong>. {{ s.rateNote }}</p>
+    <p class="missing">[Full page coming next round]</p>
+    <a class="btn" href="/contact/">Get a quote →</a>
+  </div>
+</section>

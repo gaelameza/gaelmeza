@@ -1,0 +1,28 @@
+{
+  "name": "gaelmeza",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gaelameza/gaelmeza.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gaelameza/gaelmeza/issues"
+  },
+  "homepage": "https://github.com/gaelameza/gaelmeza#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0"
+  },
+  "type": "module",
+  "private": true
+}

@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: Work
+permalink: /work/
+---
+<section class="sec" style="border-bottom:0">
+  <div class="wrap">
+    <div class="sec__head"><h1 class="display" style="font-size:clamp(44px,10vw,150px)">Work<span class="red">.</span></h1><p>Brands, businesses and the local soccer scene.</p></div>
+    <div class="work">
+      {%- for p in projects %}
+      <a class="work__card" href="/work/{{ p.slug }}/">
+        <div class="work__media">{% if p.cover %}<img src="{{ p.cover }}" alt="{{ p.title }}" loading="lazy">{% else %}<div class="ph">[Photo: {{ p.title }}]</div>{% endif %}</div>
+        <span class="label muted">{{ p.tags | join(" · ") }}</span>
+        <h3>{{ p.title }}</h3><p>{{ p.client }}</p>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

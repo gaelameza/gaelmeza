@@ -1,0 +1,14 @@
+{
+  "name": "Gael Meza",
+  "url": "https://gaelmeza.com",
+  "area": "Austin and DFW",
+  "email": "mezagaelalejandro@gmail.com",
+  "instagram": { "handle": "@gaelmezamedia", "url": "https://www.instagram.com/gaelmezamedia/" },
+  "linkedin": "https://www.linkedin.com/in/gael-meza",
+  "nav": [
+    { "label": "Services", "url": "/#services" },
+    { "label": "Work", "url": "/work/" },
+    { "label": "About", "url": "/about/" },
+    { "label": "Experience", "url": "/experience/" }
+  ]
+}

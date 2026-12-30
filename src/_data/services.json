@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "social-media",
+    "name": "Social Media",
+    "short": "Full-service management for Instagram, TikTok and Facebook.",
+    "rate": "From $750/month",
+    "rateNote": "Full service, 3 platforms: IG, TikTok, Facebook.",
+    "includes": ["Monthly on-site shoot", "Pro camera and mobile Reels", "Photos and graphics", "Captions, posting and scheduling", "Content calendar", "Weekly engagement report"],
+    "color": "blue"
+  },
+  {
+    "slug": "email-sms",
+    "name": "Email & SMS",
+    "short": "Campaigns that bring regulars back and fill slow days.",
+    "rate": "New service",
+    "rateNote": "Sample campaigns on the page.",
+    "includes": ["Promo and holiday emails", "Booking and rebooking texts", "Designed in your brand system"],
+    "color": ""
+  },
+  {
+    "slug": "photography",
+    "name": "Photography",
+    "short": "Soccer, editorial and lifestyle.",
+    "rate": "$90 to $170/hr",
+    "rateNote": "Depending on project scope, hours and content needed. Plus fees or equipment if needed.",
+    "includes": ["Soccer and matchday", "Editorial and fashion", "Lifestyle and product"],
+    "color": ""
+  },
+  {
+    "slug": "videography",
+    "name": "Videography",
+    "short": "Commercial, business and sports.",
+    "rate": "$90 to $170/hr",
+    "rateNote": "Depending on project scope, hours and content needed. Plus fees or equipment if needed.",
+    "includes": ["Commercial spots", "Business and brand content", "Sports and event recaps"],
+    "color": "red"
+  }
+]

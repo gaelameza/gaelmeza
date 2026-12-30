@@ -1,0 +1,93 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  <div class="wrap">
+    <div class="hero__text">
+      <div class="hero__meta label"><span>Gael Meza</span><span>{{ site.area }}</span><span>Social · Email &amp; SMS · Photo · Video</span></div>
+      <h1 class="display">Social that moves the numbers<span class="red">.</span></h1>
+      <p class="hero__line">I plan it, shoot it, design it, post it, and write it. Every piece starts with one question: why would someone care?</p>
+      <div class="ctas">
+        <a class="btn" href="/contact/">Get a quote →</a>
+        <a class="btn btn--line" href="/about/">Read my story</a>
+      </div>
+    </div>
+    <figure class="hero__img" style="margin:0">
+      <img src="/assets/img/photo/light-trails-1600.jpg" alt="Nike Mercurial boot lit with a blue-gelled edge light and light trails" width="1600" height="2000">
+    </figure>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2 class="display">Services<span class="red">.</span></h2>
+      <p>One person from the plan to the post. Book one service or the whole package.</p>
+    </div>
+    <div class="svc rv">
+      {%- for s in services %}
+      <a class="svc__card{% if s.color %} blk-{{ s.color }}{% endif %}" href="/{{ s.slug }}/">
+        <span class="label">0{{ loop.index }}</span>
+        <h3>{{ s.name }}</h3>
+        <p class="svc__note">{{ s.short }}</p>
+        <div class="svc__rate">{{ s.rate }}</div>
+        <p class="svc__note muted">{{ s.rateNote }}</p>
+        <ul>{% for i in s.includes %}<li>{{ i }}</li>{% endfor %}</ul>
+        <span class="link svc__go">See {{ s.name }} →</span>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2 class="display">Selected work<span class="red">.</span></h2>
+      <p>Brands, businesses and the local soccer scene.</p>
+    </div>
+    <div class="work">
+      {%- for p in projects %}
+      <a class="work__card rv" href="/work/{{ p.slug }}/">
+        <div class="work__media">
+          {%- if p.cover %}<img src="{{ p.cover }}" alt="{{ p.title }}" loading="lazy" width="800" height="1067">
+          {%- else %}<div class="ph">[Photo: {{ p.title }}]</div>{% endif %}
+        </div>
+        <span class="label muted">{{ p.tags | join(" · ") }}</span>
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.client }}</p>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="story blk-red rv">
+      <div>
+        <span class="label">My story</span>
+        <h2 class="display" style="margin:12px 0 18px">From the sales floor to the camera<span>.</span></h2>
+        <p class="missing">[WRITE: two or three lines that open your story]</p>
+        <a class="btn btn--paper" href="/about/">Read the whole story →</a>
+      </div>
+      <blockquote>“Every piece starts with one question: why would someone care?”</blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec__head rv">
+      <h2 class="display">By the numbers<span class="red">.</span></h2>
+      <p>Results from running social for Soccer Post, America's Soccer Store.</p>
+    </div>
+    <div class="stats rv">
+      <div class="stat blk-blue"><span class="stat__n">6.9M</span><span class="label">Views on one creator collab</span></div>
+      <div class="stat"><span class="stat__n">5M+</span><span class="label">Austin account views, year one</span></div>
+      <div class="stat"><span class="stat__n">130K+</span><span class="label">YouTube views in 30 days</span></div>
+      <div class="stat blk-red"><span class="stat__n">~800K</span><span class="label">World Cup program views</span></div>
+    </div>
+    <div class="stats-foot"><span class="label muted">Soccer Post, 2024 to now</span><a class="link" href="/experience/">See my experience →</a></div>
+  </div>
+</section>

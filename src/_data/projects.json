@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "gateway-nail-lounge",
+    "title": "Gateway Nail Lounge",
+    "client": "Nail salon, Denison, TX",
+    "tags": ["Social Media", "Commercial video", "Photography"],
+    "summary": "Monthly social for a nail salon: on-site shoots, Reels, photos, graphics, posting and weekly reporting across Instagram, TikTok and Facebook.",
+    "did": ["Monthly on-site content shoot", "Pro camera Reels for promos and services", "Trend-led mobile Reels", "Photos of nail work, the team and the salon", "Promo graphics", "Captions, scheduling and a weekly engagement report"],
+    "cover": null,
+    "media": []
+  },
+  {
+    "slug": "destino",
+    "title": "Destino",
+    "client": "Streetwear brand, Austin, TX",
+    "tags": ["Photography", "Video"],
+    "summary": "Editorial and fashion photography of new drops for ecommerce and social, plus video footage, shot and graded.",
+    "did": ["Editorial and fashion photography of new drops", "Ecommerce and social imagery", "Video: raw and graded footage"],
+    "cover": "/assets/img/destino/padres-800.jpg",
+    "media": ["/assets/img/destino/padres-1600.jpg", "/assets/img/destino/pink-portrait-1600.jpg", "/assets/img/destino/pink-mercado-1600.jpg", "/assets/img/destino/family-1600.jpg", "/assets/img/destino/tree-1600.jpg", "/assets/img/destino/pink-wall-1600.jpg"]
+  },
+  {
+    "slug": "vanta-athletics",
+    "title": "Vanta Athletics",
+    "client": "Athletics brand",
+    "tags": ["Photography", "Video"],
+    "summary": "Photography coverage, a video recap reel and social clips.",
+    "did": ["Photography coverage", "Video recap reel", "Social clips"],
+    "cover": null,
+    "media": []
+  },
+  {
+    "slug": "noche-de-barrio",
+    "title": "Noche de Barrio",
+    "client": "An adidas x Soccer Post event hosted at Barrio Club de Fútbol",
+    "tags": ["Production", "Photography"],
+    "summary": "Street soccer event in Austin celebrating Mexican culture through music, art, food and fútbol.",
+    "did": ["Shot list, drone plan and production spreadsheet", "Event photography", "Directed the recap edit with the external studio", "Recap caption and partner tagging"],
+    "cover": null,
+    "media": []
+  },
+  {
+    "slug": "charly-heritage",
+    "title": "Charly Heritage",
+    "client": "Charly x Soccer Post, Mexico heritage collection",
+    "tags": ["Photography", "Video", "Production"],
+    "summary": "Downtown Austin street style shoot, published as a four-way collaboration: Charly USA, Charly Fútbol, Soccer Post and Soccer Post ATX.",
+    "did": ["Produced the shoot", "Photography", "Film, shot and edited"],
+    "cover": "/assets/img/photo/charly-street-800.jpg",
+    "media": ["/assets/img/photo/charly-street-1600.jpg", "/assets/img/photo/charly-heritage-1600.jpg", "/assets/img/photo/charly-detail-1600.jpg"]
+  },
+  {
+    "slug": "local-soccer-scene",
+    "title": "Local soccer scene",
+    "client": "Bandits FC, Diablos and more",
+    "tags": ["Photography", "Video"],
+    "summary": "[MISSING: what you made for Bandits FC and Diablos]",
+    "did": [],
+    "cover": null,
+    "media": []
+  }
+]

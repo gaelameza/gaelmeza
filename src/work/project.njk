@@ -1,0 +1,21 @@
+---
+layout: base.njk
+pagination:
+  data: projects
+  size: 1
+  alias: p
+permalink: "/work/{{ p.slug }}/"
+eleventyComputed:
+  title: "{{ p.title }}"
+---
+<section class="stub">
+  <div class="wrap">
+    <span class="label">{{ p.tags | join(" · ") }}</span>
+    <h1 class="display" style="margin-top:14px">{{ p.title }}<span class="red">.</span></h1>
+    <p style="font-size:20px">{{ p.client }}</p>
+    <p>{{ p.summary }}</p>
+    {% if p.did.length %}<ul>{% for d in p.did %}<li>{{ d }}</li>{% endfor %}</ul>{% endif %}
+    <p class="missing">[Full project page coming next round]</p>
+    <a class="link" href="/work/">← All work</a>
+  </div>
+</section>
